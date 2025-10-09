@@ -986,6 +986,30 @@ strong {
   }
 }
 
+.buy-ticket span::after{
+  content: '\266B';
+  transition: padding 0.7s ease, content 0.7s ease;
+}
+
+.buy-ticket:hover span::after{
+  padding-right: 20px;
+  content: '\27A9';
+}
+
+.begin-button span::after {
+  content: '\270C';
+} 
+
+.begin-button {
+  transition: padding 1s ease, font-size 1s ease;
+}
+
+.begin-button:hover {
+  padding: 30px 50px;
+  font-size: 20px;
+}
+
+
 @media screen and (max-width: 767px) {
   .custom-btn {
     font-size: 14px;
@@ -1015,20 +1039,3 @@ strong {
   }
 }
 
-.form {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.contact-section{
-  background-color: #000000;
-  color: white; 
-}
-.contact-section h1{
-  color: #F8CB2E;
-  padding-left: 100px;
-}
-
-.contact-section p{
-  color: white;
-}

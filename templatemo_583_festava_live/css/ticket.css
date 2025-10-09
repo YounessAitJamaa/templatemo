@@ -1,0 +1,93 @@
+#buy-ticket {
+    width: 100%;
+    padding: 80px 0px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ticket-box {
+    display: flex;
+    width: 80%;
+    border-radius: 10px;
+    border-radius: 10px;
+    max-width: 1000px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+}
+
+.left {
+    flex: 1;
+    background-image: url('/images/pexels-pixabay-210742.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.right {
+    flex: 1;
+    padding: 20px;
+}
+
+.ticket-box h1{
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.ticket-box label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: rgb(51, 51, 51);
+}
+
+
+.ticket-box input,
+.ticket-box select{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid rgb(204, 204, 204);
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+.ticket-box input:focus,
+.ticket-box select:focus {
+    border-color: black;
+    outline: none;
+}
+
+.buy-button {
+    padding: 15px 20px;
+    background-color: #EE5007;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: background-color 0.5s ease-in-out, box-shadow 0.5s ease-in-out, padding 0.5s ease;
+}
+
+.buy-button:hover {
+    background-color: #c01f27;
+    box-shadow: 0 5px 10px black;
+}
+
+.buy-button span::after {
+    content: '\00bb';
+    opacity: 0; 
+}
+
+.buy-button:hover {
+    padding-right: 30px;
+}
+
+.buy-button:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+
+@media (max-width : 768px) {
+    .left{
+        display: none;
+    }
+}
