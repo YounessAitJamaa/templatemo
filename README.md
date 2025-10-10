@@ -36,6 +36,6 @@
      ```bash
        cd templatemo_583_festava_live
 
-  5. **Open the site in a browser**
-       Open index.html in your browser to view the homepage
+  5. **Open index.html in your browser to view the homepage**
+       
      
