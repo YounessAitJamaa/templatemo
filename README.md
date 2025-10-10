@@ -32,8 +32,8 @@
      git clone https://github.com/YounessAitJamaa/templatemo.git
      
   3. **Navigate into the project folder**
-     cd templatemo_583_festava_live
+       cd templatemo_583_festava_live
 
   5. **Open the site in a browser**
-     Open index.html in your browser to view the homepage
+       Open index.html in your browser to view the homepage
      
