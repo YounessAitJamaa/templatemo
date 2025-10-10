@@ -1009,6 +1009,10 @@ strong {
   font-size: 20px;
 }
 
+.logo {
+  width: 120px;
+  padding-top: 10px;
+}
 
 @media screen and (max-width: 767px) {
   .custom-btn {
