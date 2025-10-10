@@ -1,6 +1,7 @@
 # Project Title
   Festava Live
 
+  ![images alt](https://github.com/YounessAitJamaa/templatemo/blob/76a40c0bdc3929078271150c83c724ecc81bd4d5/templatemo_583_festava_live/images/homepage.png)
 # Description
   A static fistival website built using **HTML5** and **CSS** , showcasing event details, guest appearances, shedule, pricing, and a ticket booking form.
 
